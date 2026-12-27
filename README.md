@@ -1,6 +1,6 @@
 # 🚚 Freight Quote & Invoice Auditor
 
-> **Live App:** [Launch Streamlit Dashboard (Add Live URL Here)](https://your-app-name.streamlit.app)
+> **Live App:** [Launch Streamlit Dashboard (Freight Auditor)](https://freight-auditor-knjwyqnepnxwac5aamtczh.streamlit.app/)
 
 A Python and Streamlit decision-support tool that audits multi-currency road freight quotes and carrier invoices—built for European EV / lithium-ion battery (ADR Class 9) transport corridors.
 
